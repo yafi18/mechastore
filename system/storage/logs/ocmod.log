@@ -1,0 +1,297 @@
+2025-10-12 3:01:55 - MOD: Modification Default
+
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 69
+
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 77
+LINE: 151
+LINE: 168
+
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 59
+
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 67
+LINE: 73
+
+FILE: system/library/template/template.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 18
+
+FILE: system/library/template/twig.php
+CODE: if (is_file($file)) {
+LINE: 13
+----------------------------------------------------------------
+MOD: Electronic Theme Free
+
+FILE: catalog/model/catalog/product.php
+CODE: public function checkProductCategory($product_id, $category_ids) {
+LINE: 563
+
+FILE: catalog/controller/common/header.php
+CODE: $data['telephone']
+LINE: 74
+
+FILE: catalog/controller/common/footer.php
+CODE: $data['powered']
+LINE: 46
+
+FILE: catalog/controller/product/category.php
+CODE: $data['products'][] = array(
+LINE: 200
+CODE: $data['products'][] = array(
+LINE: 203
+
+FILE: catalog/controller/product/special.php
+CODE: $data['products'] = array();
+LINE: 72
+CODE: $data['products'][] = array(
+LINE: 130
+CODE: $data['products'][] = array(
+LINE: 135
+
+FILE: catalog/controller/extension/module/bestseller.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 62
+CODE: $data['products'][] = array(
+LINE: 67
+
+FILE: catalog/controller/extension/module/latest.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 62
+CODE: $data['products'][] = array(
+LINE: 67
+
+FILE: catalog/controller/extension/module/special.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 69
+CODE: $data['products'][] = array(
+LINE: 74
+
+FILE: catalog/controller/extension/module/featured.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 69
+CODE: $data['products'][] = array(
+LINE: 74
+
+FILE: catalog/controller/product/product.php
+CODE: $data['description']
+LINE: 273
+CODE: $data['products'] = array();
+LINE: 418
+CODE: $data['products'][] = array(
+LINE: 468
+CODE: $data['products'][] = array(
+LINE: 473
+----------------------------------------------------------------
+2025-10-12 3:08:06 - MOD: Modification Default
+
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 69
+
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 77
+LINE: 151
+LINE: 168
+
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 59
+
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 67
+LINE: 73
+
+FILE: system/library/template/template.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 18
+
+FILE: system/library/template/twig.php
+CODE: if (is_file($file)) {
+LINE: 13
+----------------------------------------------------------------
+MOD: Electronic Theme Free
+
+FILE: catalog/model/catalog/product.php
+CODE: public function checkProductCategory($product_id, $category_ids) {
+LINE: 563
+
+FILE: catalog/controller/common/header.php
+CODE: $data['telephone']
+LINE: 74
+
+FILE: catalog/controller/common/footer.php
+CODE: $data['powered']
+LINE: 46
+
+FILE: catalog/controller/product/category.php
+CODE: $data['products'][] = array(
+LINE: 200
+CODE: $data['products'][] = array(
+LINE: 203
+
+FILE: catalog/controller/product/special.php
+CODE: $data['products'] = array();
+LINE: 72
+CODE: $data['products'][] = array(
+LINE: 130
+CODE: $data['products'][] = array(
+LINE: 135
+
+FILE: catalog/controller/extension/module/bestseller.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 62
+CODE: $data['products'][] = array(
+LINE: 67
+
+FILE: catalog/controller/extension/module/latest.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 62
+CODE: $data['products'][] = array(
+LINE: 67
+
+FILE: catalog/controller/extension/module/special.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 69
+CODE: $data['products'][] = array(
+LINE: 74
+
+FILE: catalog/controller/extension/module/featured.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 69
+CODE: $data['products'][] = array(
+LINE: 74
+
+FILE: catalog/controller/product/product.php
+CODE: $data['description']
+LINE: 273
+CODE: $data['products'] = array();
+LINE: 418
+CODE: $data['products'][] = array(
+LINE: 468
+CODE: $data['products'][] = array(
+LINE: 473
+----------------------------------------------------------------
+2025-10-12 3:16:10 - MOD: Modification Default
+
+FILE: system/engine/action.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 69
+
+FILE: system/engine/loader.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 77
+LINE: 151
+LINE: 168
+
+FILE: system/library/config.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 59
+
+FILE: system/library/language.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 67
+LINE: 73
+
+FILE: system/library/template/template.php
+REGEX: ~(require|include)(_once)?\(([^)]+)~
+LINE: 18
+
+FILE: system/library/template/twig.php
+CODE: if (is_file($file)) {
+LINE: 13
+----------------------------------------------------------------
+MOD: Electronic Theme Free
+
+FILE: catalog/model/catalog/product.php
+CODE: public function checkProductCategory($product_id, $category_ids) {
+LINE: 563
+
+FILE: catalog/controller/common/header.php
+CODE: $data['telephone']
+LINE: 74
+
+FILE: catalog/controller/common/footer.php
+CODE: $data['powered']
+LINE: 46
+
+FILE: catalog/controller/product/category.php
+CODE: $data['products'][] = array(
+LINE: 200
+CODE: $data['products'][] = array(
+LINE: 203
+
+FILE: catalog/controller/product/special.php
+CODE: $data['products'] = array();
+LINE: 72
+CODE: $data['products'][] = array(
+LINE: 130
+CODE: $data['products'][] = array(
+LINE: 135
+
+FILE: catalog/controller/extension/module/bestseller.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 62
+CODE: $data['products'][] = array(
+LINE: 67
+
+FILE: catalog/controller/extension/module/latest.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 62
+CODE: $data['products'][] = array(
+LINE: 67
+
+FILE: catalog/controller/extension/module/special.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 69
+CODE: $data['products'][] = array(
+LINE: 74
+
+FILE: catalog/controller/extension/module/featured.php
+CODE: $data['products'] = array();
+LINE: 12
+CODE: $data['products'][] = array(
+LINE: 69
+CODE: $data['products'][] = array(
+LINE: 74
+
+FILE: catalog/controller/product/product.php
+CODE: $data['description']
+LINE: 273
+CODE: $data['products'] = array();
+LINE: 418
+CODE: $data['products'][] = array(
+LINE: 468
+CODE: $data['products'][] = array(
+LINE: 473
+----------------------------------------------------------------
